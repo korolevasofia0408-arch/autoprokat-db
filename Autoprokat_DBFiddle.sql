@@ -1,4 +1,4 @@
--- PostgreSQL. Выполнить один раз в учебной базе.
+
 BEGIN;
 CREATE SCHEMA autoprokat;
 SET search_path TO autoprokat, public;
@@ -90,7 +90,7 @@ CREATE TABLE rental_service (
     PRIMARY KEY (rental_id, service_id)
 );
 
--- Тестовые данные.
+
 
 INSERT INTO filial (city, address, phone) VALUES
     ('Новосибирск', 'Учебный офис 1', '+70000000001'),
