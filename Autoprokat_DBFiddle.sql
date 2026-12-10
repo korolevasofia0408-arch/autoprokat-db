@@ -150,8 +150,3 @@ INSERT INTO rental (
 INSERT INTO rental_service (rental_id, service_id, quantity, price_per_day) VALUES
     (1, 1, 1, 350), (1, 2, 1, 500), (3, 1, 2, 400), (4, 3, 1, 750);
 COMMIT;
-
--- Проверка наполнения базы.
-SELECT rental_id, car_id, start_at, daily_rate, status
-FROM autoprokat.rental
-ORDER BY rental_id;
